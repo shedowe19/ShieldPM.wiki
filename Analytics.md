@@ -101,11 +101,7 @@ echo "0 3 * * 3 root /usr/bin/geoipupdate > /dev/null 2>&1" > /etc/cron.d/geoipu
 
 #### 2. Enable Nginx Module
 
-```
-# Docker (compose.yaml)
-    environment:
-      - "NGINX_LOAD_GEOIP2_MODULE=true"
-```
+Set `NGINX_LOAD_GEOIP2_MODULE=true`:
 
 ```yaml
 # Docker (compose.yaml)
